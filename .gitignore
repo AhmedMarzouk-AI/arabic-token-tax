@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 550 MB of downloads, re-created by `make data`
+data/raw/*
+!data/raw/manifest.json
+
+# rebuilt by `make cache`
+data/processed/cache/
+data/processed/partial/

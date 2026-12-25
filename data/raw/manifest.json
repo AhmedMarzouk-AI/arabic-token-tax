@@ -1,0 +1,54 @@
+{
+  "fetched_at": "2026-12-25T12:00:04+00:00",
+  "total_bytes": 550115112,
+  "sources": [
+    {
+      "name": "flores_pairs",
+      "url": "https://huggingface.co/datasets/bri25yu/flores200_devtest_translation_pairs/resolve/main/data/devtest-00000-of-00036-cc8a0cb14d0d2fbd.parquet",
+      "file": "flores/flores200_devtest_pairs_shard0.parquet",
+      "bytes": 259627867,
+      "sha256": "9241a4935ae80c75167b034babef066beb838f909c5bba4e6a856bab090ec2e5",
+      "note": "FLORES-200 devtest translation pairs, shard 0 of 36 (ungated mirror)."
+    },
+    {
+      "name": "tatoeba",
+      "url": "https://object.pouta.csc.fi/OPUS-Tatoeba/v2023-04-12/moses/ar-en.txt.zip",
+      "file": "tatoeba/ar-en.txt.zip",
+      "bytes": 985836,
+      "sha256": "5fddf00ddec30717e221fdf33f5d2a3770db44277fe467c41e024e31d367009a",
+      "note": "OPUS Tatoeba ar-en, everyday short sentences."
+    },
+    {
+      "name": "ted2020",
+      "url": "https://object.pouta.csc.fi/OPUS-TED2020/v1/moses/ar-en.txt.zip",
+      "file": "ted2020/ar-en.txt.zip",
+      "bytes": 31276512,
+      "sha256": "cb096dee81f109e88440ab4344b3b0cc3ebdbcc02e27242544cd560c6d043c65",
+      "note": "OPUS TED2020 ar-en, spoken-register talks with transcripts."
+    },
+    {
+      "name": "wikipedia",
+      "url": "https://object.pouta.csc.fi/OPUS-Wikipedia/v1.0/moses/ar-en.txt.zip",
+      "file": "wikipedia/ar-en.txt.zip",
+      "bytes": 16097997,
+      "sha256": "6cae36918d61b77db5015db59fbd7d0425f148a620e44d1a6d54e821dfe41a08",
+      "note": "OPUS Wikipedia ar-en, encyclopedic prose."
+    },
+    {
+      "name": "dialect_corpus",
+      "url": "https://huggingface.co/datasets/dataflare/arabic-dialect-corpus/resolve/main/data/train-00000-of-00001.parquet",
+      "file": "dialect/train-00000-of-00001.parquet",
+      "bytes": 26183021,
+      "sha256": "f539a99bf1b8121ba2cc3fbb7fe0bbedd8f54d04dd095d86721faf7e59a7fbb3",
+      "note": "dataflare/arabic-dialect-corpus, dialect-labelled utterances."
+    },
+    {
+      "name": "egyptian",
+      "url": "https://huggingface.co/datasets/Prickly-Labs/1.9M-Egyptian-Corpus/resolve/main/data/train-00000-of-00003.parquet",
+      "file": "egyptian/train-00000-of-00003.parquet",
+      "bytes": 215943879,
+      "sha256": "7a9d1c8ed0ad3fd44398b5998e64cc4d9195b31bbfcbd176aa2aaf527a5cb070",
+      "note": "Prickly-Labs 1.9M Egyptian Corpus, part 1 of 3."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+corpus,register,domain,documents
+dialect-corpus,Egyptian,transcribed speech,5000
+dialect-corpus,Gulf,transcribed speech,5000
+dialect-corpus,Iraqi,transcribed speech,4769
+dialect-corpus,Levantine,transcribed speech,2025
+dialect-corpus,Maghrebi,transcribed speech,319
+dialect-corpus,Sudanese,transcribed speech,19
+dialect-corpus,Yemeni,transcribed speech,179
+egyptian-1.9m,Egyptian,social / consumer,20000
+tatoeba,MSA (everyday),short sentences,20000
+ted2020,MSA (spoken),talk transcripts,5000
+wikipedia,MSA,encyclopedia,5000

@@ -16,6 +16,17 @@ Nothing here is estimated. Every number in this README is rendered from `data/pr
 
 **4. Arabic-specific vocabularies invert the ratio.** AraBERT, MARBERT, CAMeL-BERT and bert-base-arabic all score below 1.0x against English, because their vocabularies are Arabic-heavy and they pay the cost on the English side instead. That is the same finding from the other direction: what you are measuring is vocabulary coverage, not language.
 
+## Which tokenizer should you serve Arabic on
+
+If you are picking a general-purpose model to serve Arabic, pick it on its tokenizer as well as its quality, because the price difference is a factor of three:
+
+- **Serve Arabic on GPT-4o's o200k_base** if you are on OpenAI. It costs {{O200K_TED}}x English for the same content, against {{CL100K_TED}}x on GPT-4's cl100k_base. Moving from the older tokenizer to the newer one halves the Arabic bill for identical text.
+- **BLOOM and Mistral NeMo are the cheapest general-purpose tokenizers measured here**, at {{BLOOM_TED}}x and {{MISTRAL_TED}}x, with Gemma 2 at {{GEMMA_TED}}x.
+- **Do not serve Arabic on cl100k_base or SmolLM2's tokenizer.** They charge {{CL100K_TED}}x and {{SMOLLM_TED}}x what English costs, and no amount of prompt trimming fixes a tokenizer.
+- **If you control the model, an Arabic-heavy vocabulary wins outright**: AraBERT and CAMeL-BERT tokenizers cost less for Arabic than for the English translation of the same text. The catch is that these are encoders, not chat models, so this is an argument for an Arabic vocabulary, not for these four checkpoints.
+
+This is a billing argument, not a quality one. A tokenizer that is cheap on Arabic can still be worse at Arabic, and the tables above say nothing about accuracy.
+
 ## The tables
 
 ### 1. Arabic against English on the same documents
